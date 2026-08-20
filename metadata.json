@@ -1,0 +1,6 @@
+{
+  "name": "Donn's Passport Bulk Process",
+  "description": "Upload passport JPG/JPEG images to scan and extract key details into a live table, and export them directly to an Excel sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
