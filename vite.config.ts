@@ -3,10 +3,9 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(({ command }) => {
+export default defineConfig(() => {
   return {
-    // Must match your exact repository name, including casing:
-    base: command === 'build' ? '/PassportProcessing/' : '/',
+    base: '/PassportProcessing/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
