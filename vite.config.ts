@@ -5,7 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/PassportProcessing/',
+    base: '/PassportProcessing/', // Hardcoded so it never misses your repo name
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
