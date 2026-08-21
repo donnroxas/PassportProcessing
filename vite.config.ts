@@ -5,9 +5,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(({ command }) => {
   return {
-    // IMPORTANT: Replace 'YOUR-REPOSITORY-NAME' with your actual GitHub repo name
-    base: command === 'build' ? '/PassportProcessing
-/' : '/',
+    // Must match your exact repository name, including casing:
+    base: command === 'build' ? '/PassportProcessing/' : '/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
